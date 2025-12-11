@@ -1,0 +1,32 @@
+.missao {
+  background-color: #00745a;
+  color: white;
+  padding: 4rem 6rem;
+  h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+  &__text {
+    font-size: 1.2rem;
+    margin-bottom: 3rem;
+  }
+  &__cards {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 3em;
+  }
+  &__card {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 24vw;
+    height: 24vh;
+    border: solid white;
+    border-radius: 12px;
+    padding: 0 3rem;
+  }
+}

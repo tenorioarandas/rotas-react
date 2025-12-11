@@ -1,0 +1,54 @@
+.footer {
+  background-color: #0b0b0b;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 4rem 0;
+  &__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+  }
+  &__list {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 150px;
+    padding: 0 2rem;
+    &:nth-child(1) {
+      width: 400px;
+      height: 100px;
+    }
+    h4 {
+      font-size: 1.2rem;
+    }
+    a {
+      color: white;
+      text-decoration: none;
+    }
+  }
+  &__logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+}
+
+.footer__contact {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  img {
+    width: 20px;
+    display: inline;
+  }
+}
+
+.footer__credits {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  border-top: solid 1px black;
+  padding-top: 3rem;
+}
