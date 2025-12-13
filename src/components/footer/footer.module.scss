@@ -1,3 +1,5 @@
+@import "../../variables";
+
 .footer {
   background-color: #0b0b0b;
   color: white;
@@ -51,4 +53,60 @@
   justify-content: center;
   border-top: solid 1px black;
   padding-top: 3rem;
+}
+
+@media (max-width: 640px) {
+  .footer {
+    &__content {
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      align-items: center;
+      justify-content: space-around;
+    }
+    &__list {
+      margin-bottom: 1rem;
+      height: 80px;
+      h4 {
+        font-size: $--size-lg;
+      }
+    }
+    &__logo {
+      margin: 0 auto;
+      img {
+        width: $--size-2xl;
+      }
+    }
+    p,
+    a {
+      font-size: $--size-sm;
+    }
+    &__text {
+      margin-top: -3rem;
+    }
+  }
+}
+@media (max-width: 475px) {
+  .footer {
+    &__list {
+      margin-bottom: 1rem;
+      height: 80px;
+      h4 {
+        font-size: $--size-lg;
+      }
+    }
+    &__logo {
+      margin: 0 auto;
+      img {
+        width: $--size-2xl;
+      }
+    }
+    p,
+    a {
+      font-size: $--size-sm;
+    }
+    &__text {
+      margin-top: -3rem;
+    }
+  }
 }

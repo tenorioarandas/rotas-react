@@ -1,12 +1,15 @@
+@import "../../variables";
+
 .hero {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 3rem;
   padding: 4rem 6rem;
+  border-top: solid 1px;
 
-  .content {
-    max-width: 450px;
+  .hero__content {
+    width: 450px;
 
     h1 {
       font-size: 3rem;
@@ -15,7 +18,7 @@
       margin: 1.5rem 0;
     }
 
-    .text {
+    .hero__text {
       font-size: 1.2rem;
       margin-bottom: 1rem;
       margin: 1.5rem 0;
@@ -23,25 +26,25 @@
   }
 }
 
-.boxButton {
+.hero__boxButton {
   display: flex;
   gap: 1.5rem;
 
   a {
-    background-color: #00745a;
+    background-color: $--clr-lightgreen;
     color: white;
     font-weight: 500;
     text-decoration: none;
     padding: 1rem 2rem;
     border-radius: 10px;
     &:hover {
-      background-color: #02634c;
+      background-color: $--clr-darkgreen;
       transition: 0.5s;
     }
     &:nth-child(2) {
       background-color: white;
-      color: #00745a;
-      border: solid 2px #00745a;
+      color: $--clr-lightgreen;
+      border: solid 2px $--clr-darkgreen;
     }
     &:hover {
       background-color: #02634c;
@@ -53,4 +56,112 @@
 
 .imgMedico {
   border-radius: 15px;
+  width: 30rem;
+}
+
+/* 2xl */
+@media (max-width: 1536px) {
+}
+
+/* xl */
+@media (max-width: 1280px) {
+  .hero {
+    padding: 4rem 4rem;
+    h1 {
+      font-size: $--size-7xl;
+    }
+    .hero__text {
+      font-size: $--size-xl;
+    }
+  }
+  .hero__boxButton {
+    a {
+      font-size: $--size-base;
+    }
+  }
+}
+
+/* lg */
+@media (max-width: 1024px) {
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1rem;
+    &hero__content {
+      display: flex;
+      flex-direction: column;
+      max-width: 100%;
+      margin-top: 1rem;
+      img {
+        width: $--size-10xl;
+      }
+      h1 {
+        font-size: $--size-5xl;
+      }
+      .hero__text {
+        font-size: $--size-base;
+        margin-top: 0rem;
+      }
+    }
+    .hero__boxButton {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      a {
+        font-size: $--size-base;
+        padding-left: $--size-4xl;
+        padding-right: $--size-4xl;
+      }
+    }
+  }
+  .imgMedico {
+    display: none;
+  }
+}
+
+/* md */
+@media (max-width: 768px) {
+}
+
+/* sm */
+@media (max-width: 640px) {
+}
+
+/* xs */
+@media (max-width: 475px) {
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1rem;
+    &__content {
+      display: flex;
+      flex-direction: column;
+      max-width: 100%;
+      margin-top: 1rem;
+      img {
+        width: $--size-10xl;
+      }
+      h1 {
+        font-size: $--size-4xl;
+      }
+      .hero__text {
+        font-size: $--size-sm;
+        margin-top: 0rem;
+      }
+      .hero__boxButton {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        a {
+          font-size: $--size-sm;
+          padding-left: $--size-4xl;
+          padding-right: $--size-4xl;
+        }
+      }
+    }
+  }
 }

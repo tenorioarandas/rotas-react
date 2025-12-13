@@ -1,13 +1,15 @@
-header {
+@import "../../variables";
+
+.header {
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 1rem 6rem;
-  border-bottom: solid 1px;
 
-  .boxLogo {
+  &__boxLogo {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 0.5rem;
 
     h2 {
@@ -28,11 +30,85 @@ header {
       color: black;
 
       &:nth-child(2) {
-        background-color: #00745a;
+        background-color: $--clr-lightgreen;
         color: white;
         padding: 0.8rem 1.2rem;
         border-radius: 10px;
+        &:hover {
+          background-color: $--clr-darkgreen;
+          transition: 0.5s;
+        }
       }
+    }
+  }
+  .header__bars {
+    background-color: white;
+    color: black;
+    display: none;
+    border: none;
+    width: 3rem;
+  }
+}
+
+/* 2xl */
+@media (max-width: 1536px) {
+  .header {
+    max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+}
+
+/* xl */
+@media (max-width: 1280px) {
+  .header {
+    max-width: 1024px;
+  }
+}
+
+/* lg */
+@media (max-width: 1024px) {
+  .header {
+    max-width: 768px;
+  }
+}
+
+/* md */
+@media (max-width: 768px) {
+  .header {
+    max-width: 640px;
+    nav {
+      display: none;
+    }
+    .header__bars {
+      display: block;
+    }
+  }
+}
+
+/* sm */
+@media (max-width: 640px) {
+  .header {
+    max-width: 475px;
+  }
+}
+
+/* xs */
+@media (max-width: 475px) {
+  .header {
+    width: 100%;
+    &__boxLogo {
+      img {
+        width: $--size-2xl;
+      }
+      h2 {
+        font-size: $--size-xs;
+      }
+    }
+    .header__bars {
+      width: $--size-2xl;
     }
   }
 }

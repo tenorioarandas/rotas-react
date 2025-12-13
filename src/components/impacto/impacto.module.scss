@@ -1,3 +1,5 @@
+@import "../../variables";
+
 .impacto {
   padding: 4rem 6rem;
   h2 {
@@ -31,4 +33,46 @@
     border-radius: 12px;
     padding: 0 3rem;
   }
+}
+
+@media (max-width: 1536px) {
+}
+@media (max-width: 1280px) {
+}
+@media (max-width: 1024px) {
+}
+@media (max-width: 768px) {
+  .impacto {
+    text-align: center;
+    padding: 1rem 0;
+    h2 {
+      font-size: $--size-4xl;
+    }
+    p {
+      font-size: $--size-sm;
+      padding: 0 1rem;
+    }
+    &__cards {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    &__card {
+      padding: 0 6rem;
+      h3,
+      p {
+        width: 20rem;
+      }
+      h3 {
+        font-size: $--size-4xl;
+      }
+      p {
+        font-size: $--size-sm;
+      }
+    }
+  }
+}
+@media (max-width: 640px) {
+}
+@media (max-width: 475px) {
 }

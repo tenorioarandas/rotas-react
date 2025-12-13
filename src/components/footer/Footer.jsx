@@ -16,7 +16,9 @@ export default function Footer() {
             </Link>
             <h4>Médicos & Dentistas</h4>
           </div>
-          <p>Saúde e cuidado sem barreiras para toda comunidade.</p>
+          <p className={S.footer__text}>
+            Saúde e cuidado sem barreiras para toda comunidade.
+          </p>
         </div>
         <div className={S.footer__list}>
           <h4>Contato</h4>

@@ -40,7 +40,7 @@ export default function sejaVoluntario() {
               />
             </div>
           </div>
-          <div className={S.inscricao__menssage}>
+          <div className={S.inscricao__message}>
             <p>Mensagem Adicional</p>
             <textarea placeholder="Conte-nos porque você quer ser voluntario..." />
           </div>

@@ -1,6 +1,9 @@
+@import "../../variables";
+
 .voluntario {
   text-align: center;
   padding: 4rem 6rem;
+  border-top: solid 1px;
   h2 {
     font-size: 2.5rem;
     font-weight: 700;
@@ -75,7 +78,7 @@
       width: 100%;
     }
   }
-  &__menssage {
+  &__message {
     display: flex;
     flex-direction: column;
     justify-content: space-around;
@@ -105,6 +108,91 @@
         background-color: #02634c;
         transition: 0.5s;
         cursor: pointer;
+      }
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  .voluntario {
+    text-align: center;
+    padding: 1rem 0;
+    h2 {
+      font-size: $--size-4xl;
+    }
+    p {
+      font-size: $--size-sm;
+      padding: 0 1rem;
+    }
+    &__cards {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    &__card {
+      padding: 0 10rem;
+      h3,
+      p {
+        width: 20rem;
+      }
+      h3 {
+        font-size: $--size-2xl;
+      }
+      p {
+        font-size: $--size-sm;
+      }
+    }
+  }
+}
+
+@media (max-width: 475px) {
+  .voluntario {
+    text-align: center;
+    padding: 1rem 0;
+    h2 {
+      font-size: $--size-4xl;
+    }
+    p {
+      font-size: $--size-sm;
+      padding: 0 1rem;
+    }
+    &__cards {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    &__card {
+      padding: 0 10rem;
+      h3,
+      p {
+        width: 20rem;
+      }
+      h3 {
+        font-size: $--size-2xl;
+      }
+      p {
+        font-size: $--size-sm;
+      }
+    }
+  }
+
+  .inscricao {
+    h3 {
+      font-size: $--size-2xl;
+    }
+    p {
+      font-size: $--size-sm;
+    }
+    input {
+      padding: $--size-sm;
+    }
+    ::placeholder {
+      font-size: $--size-xs;
+    }
+    &__submit {
+      input {
+        font-size: $--size-sm;
+        margin-top: 1rem;
       }
     }
   }

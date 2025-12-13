@@ -1,3 +1,5 @@
+@import "../../variables";
+
 .missao {
   background-color: #00745a;
   color: white;
@@ -28,5 +30,90 @@
     border: solid white 2px;
     border-radius: 12px;
     padding: 0 3rem;
+  }
+}
+
+/* 2xl */
+@media (max-width: 1536px) {
+}
+
+/* xl */
+@media (max-width: 1280px) {
+  .missao {
+    &__card {
+      height: 28vh;
+    }
+  }
+}
+
+/* lg */
+@media (max-width: 1024px) {
+  .missao {
+    text-align: center;
+    padding: 1rem 0;
+    h2 {
+      font-size: $--size-4xl;
+    }
+    p {
+      font-size: $--size-sm;
+      padding: 0 1rem;
+    }
+    &__cards {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    &__card {
+      padding: 0 9rem;
+      height: 20vh;
+
+      h3,
+      p {
+        width: 18rem;
+      }
+      h3 {
+        font-size: $--size-xl;
+      }
+      p {
+        margin-top: -1rem;
+        font-size: $--size-sm;
+      }
+    }
+  }
+}
+
+/* md */
+@media (max-width: 768px) {
+}
+
+/* sm */
+@media (max-width: 640px) {
+}
+
+/* xs */
+@media (max-width: 475px) {
+  .missao {
+    h2 {
+      font-size: $--size-4xl;
+    }
+    p {
+      font-size: $--size-sm;
+      padding: 0 1rem;
+    }
+    &__card {
+      padding: 0 9rem;
+
+      h3,
+      p {
+        width: 18rem;
+      }
+      h3 {
+        font-size: $--size-xl;
+      }
+      p {
+        margin-top: -1rem;
+        font-size: $--size-sm;
+      }
+    }
   }
 }
